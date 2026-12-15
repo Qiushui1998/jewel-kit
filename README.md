@@ -33,8 +33,9 @@
 
 ### 方式一：放进豆包的技能目录（推荐）
 
-1. 下载本仓库（`Code` → `Download ZIP`，或 `git clone`）
-2. 找到里面的 `skills/jewelry-closeup` 文件夹
+1. 到 **[Releases](https://github.com/Qiushui1998/jewel-kit/releases)** 下载最新版的 `jewelry-closeup.zip`
+   （只有这一个技能文件夹，解压后直接可用。用 `Code` → `Download ZIP` 下整个仓库也行，只是包更大、还容易多套一层目录）
+2. 解压，找到里面的 `jewelry-closeup` 文件夹（不要它的上级 `skills` 目录）
 3. 把这个文件夹整个复制到豆包的技能目录：
 
    macOS：
