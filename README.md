@@ -6,7 +6,7 @@
 
 > **下载入口**：[点这里下载技能包 jewelry-closeup.zip（10 KB）](https://github.com/Qiushui1998/jewel-kit/releases/latest)
 >
-> 上面这个链接直接进 Releases 最新版，下载列表里挑 `jewelry-closeup.zip`。也可以从仓库页右侧边栏 `About` 下面的 `Releases` 点进来。
+> 点上面这个链接直接进 Releases 最新版，页面往下滚到 **Assets**，点 `jewelry-closeup.zip`（10 KB 那个）就行。
 
 ## 效果
 
@@ -37,8 +37,8 @@
 
 ### 方式一：放进豆包的技能目录（推荐）
 
-1. 到 **[Releases](https://github.com/Qiushui1998/jewel-kit/releases)** 下载最新版的 `jewelry-closeup.zip`
-   （只有这一个技能文件夹，解压后直接可用。用 `Code` → `Download ZIP` 下整个仓库也行，只是包更大、还容易多套一层目录）
+1. 点 **[这个链接](https://github.com/Qiushui1998/jewel-kit/releases/latest)** 进最新版，页面往下滚到 **Assets**，点 `jewelry-closeup.zip`（10 KB 那个）
+   （Assets 下面另外两个是 `Source code`，不用管。用 `Code` → `Download ZIP` 下整个仓库也行，只是包更大、还容易多套一层目录）
 2. 解压，找到里面的 `jewelry-closeup` 文件夹（不要它的上级 `skills` 目录）
 3. 把这个文件夹整个复制到豆包的技能目录：
 
