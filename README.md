@@ -4,6 +4,10 @@
 
 商家不需要懂任何专业术语——不用知道什么叫「东方宣纸」、不用分得清「K 金」和「镀金」。
 
+> **下载入口**：[点这里下载技能包 jewelry-closeup.zip（10 KB）](https://github.com/Qiushui1998/jewel-kit/releases/latest)
+>
+> 上面这个链接直接进 Releases 最新版，下载列表里挑 `jewelry-closeup.zip`。也可以从仓库页右侧边栏 `About` 下面的 `Releases` 点进来。
+
 ## 效果
 
 8 种背景风格各一张主图：
