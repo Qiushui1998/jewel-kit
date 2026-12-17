@@ -4,9 +4,9 @@
 
 商家不需要懂任何专业术语——不用知道什么叫「东方宣纸」、不用分得清「K 金」和「镀金」。
 
-> **下载入口**：[点这里下载技能包 jewelry-closeup.zip（10 KB）](https://github.com/Qiushui1998/jewel-kit/releases/latest)
+> **下载入口**：[点这里下载技能包 jewelry-closeup.zip（十几 KB）](https://github.com/Qiushui1998/jewel-kit/releases/latest)
 >
-> 点上面这个链接直接进 Releases 最新版，页面往下滚到 **Assets**，点 `jewelry-closeup.zip`（10 KB 那个）就行。
+> 点上面这个链接直接进 Releases 最新版，页面往下滚到 **Assets**，点 `jewelry-closeup.zip`（最小那个，十几 KB）就行。
 
 ## 效果
 
@@ -37,7 +37,7 @@
 
 ### 方式一：放进豆包的技能目录（推荐）
 
-1. 点 **[这个链接](https://github.com/Qiushui1998/jewel-kit/releases/latest)** 进最新版，页面往下滚到 **Assets**，点 `jewelry-closeup.zip`（10 KB 那个）
+1. 点 **[这个链接](https://github.com/Qiushui1998/jewel-kit/releases/latest)** 进最新版，页面往下滚到 **Assets**，点 `jewelry-closeup.zip`（最小那个，十几 KB）
    （Assets 下面另外两个是 `Source code`，不用管。用 `Code` → `Download ZIP` 下整个仓库也行，只是包更大、还容易多套一层目录）
 2. 解压，找到里面的 `jewelry-closeup` 文件夹（不要它的上级 `skills` 目录）
 3. 把这个文件夹整个复制到豆包的技能目录：
@@ -156,6 +156,7 @@ samples/                          # 效果样图
 
 - 冷调大理石的上手图容易把背景串成白色织物
 - 原石矿区的氛围图容易冒出远山和天空
+- 上手图最容易翻车：项链要被戴在颈部垂落、手串手链要绕在手腕上，**不能用手捏着商品吊在半空当作佩戴**。佩戴位按品类写进提示词，规则在 `styles.json` 的 `common.wear_rules`
 - 水面涟漪的上手图容易带进腿和手臂
 - 03 侧视容易和 01 主图角度雷同，等于少一个景别
 - **装完在技能列表里看起来像「没装上」**：名字显示为 `Jewelry Closeup`，不是「珠宝商品特写」，且本地技能不进商店、不在「插件」页，只出现在 `技能 → 个人` 分类下
